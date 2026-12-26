@@ -146,13 +146,8 @@ erDiagram
 .
 ├── README.md
 ├── DATA_DICTIONARY.md
-├── Mini_Project_67070048_formal.ipynb
-├── transactions.csv
-├── transaction_items.csv
-├── products.csv
-├── customers.csv
-├── churn_labels.csv
-└── support_tickets.csv
+└── Mini_Project_67070048.ipynb
+
 ```
 
 ### รันบนเครื่อง
